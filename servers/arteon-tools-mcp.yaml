@@ -1,0 +1,53 @@
+id: arteon-tools-mcp
+name: Arteon Tools
+category: productivity
+description: Free unit conversion, word counts, readability scores, WCAG contrast checks and color conversion for AI assistants. No API key.
+long_description: |
+  Arteon Tools is a free remote MCP server with 8 read-only tools. It converts about
+  1,200 units in 10 quantities, counts words and characters in 18 languages and
+  estimates reading time, scores readability with Flesch, Flesch-Kincaid and Gunning FOG,
+  checks WCAG 2.2 contrast with AA and AAA results, converts colors between 37 formats
+  including OKLCH, and converts Roman numerals. It needs no account or API key and
+  allows 60 requests per minute per IP. Setup guides for 21 apps:
+  https://arteontools.com/ai-assistants
+maintainer:
+  name: Arteon
+  github: OskarWiktor
+  website: arteontools.com
+authentication:
+  type: none
+  provider: arteon
+  instructions: No credentials needed. Add https://arteontools.com/mcp as a remote MCP server (Streamable HTTP).
+endpoints:
+  production: https://arteontools.com/mcp
+capabilities:
+- id: convert_units
+  name: Convert units
+  description: Converts a number between about 1,200 units in 10 quantities.
+- id: count_text
+  name: Count text
+  description: Counts words, characters, sentences and paragraphs and estimates reading time.
+- id: check_readability
+  name: Check readability
+  description: Returns Flesch, Flesch-Kincaid and Gunning FOG scores.
+- id: check_contrast
+  name: Check contrast
+  description: Calculates the WCAG 2.2 contrast ratio with AA and AAA results.
+- id: convert_color
+  name: Convert color
+  description: Converts a color between 37 formats, including HEX, RGB, HSL and OKLCH.
+- id: convert_roman_numerals
+  name: Convert Roman numerals
+  description: Converts between Roman numerals and Arabic numbers.
+tags:
+- productivity
+- unit-conversion
+- accessibility
+- wcag
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-11-30T00:00:00Z'
+  security_audit: false
+featured: false
