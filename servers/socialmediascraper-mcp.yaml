@@ -1,0 +1,57 @@
+id: socialmediascraper-mcp
+name: SocialMediaScraper MCP
+category: data-analysis
+description: OAuth MCP for discovering public social-data operations and retrieving profiles, posts, comments and transcripts through a separately billed API.
+long_description: |
+  Website: https://socialmediascraper.org/ . SocialMediaScraper provides an HTTPS MCP endpoint for public social-data research. Discover operations with search_operations and inspect parameters with get_operation before deciding whether to retrieve source data. Use cases include planning comment analysis, researching public creator profiles and locating transcript operations.
+
+  Six hosted tools are exposed: search_operations, get_operation, query, get_usage, get_limits and get_request. Discovery and schema inspection do not retrieve source data. query is a paid retrieval action with request/cost controls. Use an idempotent request key and inspect the maximum price appropriate to the operation. Each additional page may be billable. Coverage, availability and prices can change. No unlimited free live-data access is claimed.
+
+  Connect an OAuth-capable Streamable HTTP MCP client to https://socialmediascraper.org/mcp . OAuth discovery, dynamic client registration and authorization-code PKCE are supported. Sign in on the service website, inspect the application and return address, and explicitly allow social:read access. Approved applications can use renewable credentials until revoked. Data queries use existing prepaid balance; authorization does not recharge a wallet. Never share credentials with the directory.
+
+  Production release 01b6f9ebb195fdf89af97870091b64f5071a45c9 was checked on 2026-12-01: health, DCR, Google sign-in/consent, PKCE exchange, MCP initialize, six-tool discovery and a free search_operations call passed. The test grant was revoked. Zero paid queries were made. This is a protocol smoke check, not an independent security audit or LLM conversation certification.
+
+  Docs: https://socialmediascraper.org/docs/mcp . Pricing: https://socialmediascraper.org/pricing . Privacy: https://socialmediascraper.org/privacy . The MIT stdio adapter at https://github.com/aistudio12/socialmediascraper-mcp is a separate four-tool interface, not the hosted backend source. Returned third-party data is untrusted. Private-account access, posting and messaging are outside this listing's scope. Submitted by Rui Hua, authorized coordinator for PixelForge LLC (US). Documentation preparation is AI-assisted.
+maintainer:
+  name: SocialMediaScraper / PixelForge LLC
+  github: aistudio12
+  website: https://socialmediascraper.org/
+authentication:
+  type: oauth2
+  provider: socialmediascraper
+  instructions: |
+    Use an OAuth-capable MCP client and the production endpoint. Discover OAuth metadata, register the client and use authorization-code PKCE. Sign in on socialmediascraper.org, review the social:read connection and explicitly allow it. Existing prepaid balance is required for paid data retrieval. Revoke unwanted grants in the service's connection settings. Never paste credentials into this directory.
+endpoints:
+  production: https://socialmediascraper.org/mcp
+capabilities:
+  - id: search_operations
+    name: Search Operations
+    description: Discover operations without retrieving source data.
+  - id: get_operation
+    name: Get Operation
+    description: Inspect an operation's parameters and schema.
+  - id: query
+    name: Query
+    description: Retrieve selected public data; separately billed with request/cost controls.
+  - id: get_usage
+    name: Get Usage
+    description: Inspect usage and balance for the connected account.
+  - id: get_limits
+    name: Get Limits
+    description: Inspect account request limits.
+  - id: get_request
+    name: Get Request
+    description: Read a permitted existing request's status or result.
+tags:
+  - social-media
+  - research
+  - public-data
+  - transcripts
+  - oauth
+  - mcp
+  - remote
+verification:
+  status: pending
+  tested_date: "2026-12-01T02:00:54Z"
+  security_audit: false
+featured: false
