@@ -1,0 +1,50 @@
+id: customsgrade-mcp
+name: CustomsGrade MCP Server
+category: data-analysis
+description: Which products to sell from a US warehouse instead of posting from home, the saving, and 2026 US duty
+long_description: |
+  CustomsGrade helps brands in Australia, New Zealand, the UK, Canada and Europe
+  sell to US customers for less. Give it a store link (Shopify, WooCommerce,
+  BigCommerce and most other shops) and it reads the public product pages,
+  compares a duty-paid parcel from home with a US warehouse for each product, and
+  returns which products to move, the monthly saving, break-even volume and the
+  2026 US duty rate with official sources. It also looks up any US tariff (HTS)
+  code and models duty, freight or exchange-rate changes on landed cost and margin.
+  All tools are read-only and need no account. Figures are estimates, not customs,
+  tax or legal advice. Docs: https://customsgrade.com/agents
+maintainer:
+  name: CustomsGrade
+  github: AwakeWeb3
+  website: https://customsgrade.com
+authentication:
+  type: none
+  provider: custom
+  instructions: No credentials needed. Add https://customsgrade.com/api/mcp as a remote MCP server or custom connector.
+endpoints:
+  production: https://customsgrade.com/api/mcp
+capabilities:
+- id: store.scan
+  name: Scan a Store
+  description: From a store link, which products to sell from a US warehouse and the monthly saving
+- id: routes.compare
+  name: Compare US Routes
+  description: Duty-paid parcel from home vs bulk import to a US 3PL, per product, with break-even volume
+- id: duty.lookup
+  name: Look Up US Duty
+  description: Base duty for a US tariff code and FTA status, plus 2026 extra duties by country of manufacture
+- id: tariff.simulate
+  name: Simulate a Tariff Change
+  description: Landed cost and margin before and after a duty, freight or exchange-rate change
+tags:
+- ecommerce
+- customs
+- tariffs
+- shipping
+- logistics
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-01T00:00:00Z'
+  security_audit: false
+featured: false
