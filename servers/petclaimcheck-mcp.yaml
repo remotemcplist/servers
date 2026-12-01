@@ -1,0 +1,50 @@
+id: petclaimcheck-mcp
+name: PetClaimCheck MCP Server
+category: data-analysis
+description: Sourced pet insurance denial rules, insurer comparisons and appeal steps for US and Australian insurers
+long_description: |
+  PetClaimCheck gives agents the rules pet insurers actually publish, for owners
+  whose claim was denied (declined, in Australia). It covers how each insurer
+  defines a pre-existing condition and treats cured or temporary conditions,
+  bilateral (other-side) conditions and waiting periods; sets every insurer side
+  by side on one rule; and gives the dispute and complaint steps (state
+  department of insurance in the US, IDR then AFCA in Australia) with sourced
+  time limits. Every fact links to the insurer's or regulator's own page with
+  the date it was read. All tools are read-only and need no account. General
+  information, not legal or veterinary advice. Docs: https://checkmypetclaim.com/llms.txt
+maintainer:
+  name: PetClaimCheck
+  github: AwakeWeb3
+  website: https://checkmypetclaim.com
+authentication:
+  type: none
+  provider: custom
+  instructions: No credentials needed. Add https://checkmypetclaim.com/api/mcp as a remote MCP server or custom connector.
+endpoints:
+  production: https://checkmypetclaim.com/api/mcp
+capabilities:
+- id: insurer.rules
+  name: Insurer Rules
+  description: One insurer's pre-existing, cured-condition, bilateral and waiting-period rules, sourced and dated
+- id: insurers.compare
+  name: Compare Insurers
+  description: Every covered insurer in a market side by side on one rule
+- id: escalation.path
+  name: Escalation Path
+  description: Steps to dispute a denial, including US state complaint routes and AFCA in Australia
+- id: documents.needed
+  name: Documents Needed
+  description: What to gather before appealing, with a ready request for the vet clinic
+tags:
+- insurance
+- pet-insurance
+- consumer-rights
+- appeals
+- pets
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-02T00:00:00Z'
+  security_audit: false
+featured: false
