@@ -1,0 +1,52 @@
+id: itutoronline-mcp
+name: iTutorOnline MCP Server
+category: productivity
+description: Find and book ID-checked human tutors by subject, language, country and price from any AI assistant
+long_description: |
+  iTutorOnline is an online tutoring platform where students and parents pick their own tutor.
+  This remote MCP server lets Claude, ChatGPT, Cursor or any MCP client search the live directory
+  of ID-checked human tutors, read profiles and reviews, list subjects (with EN/NL/FR/DE synonyms),
+  explain pricing, and prepare a booking that the parent or student confirms and pays in one tap.
+  All search tools are read-only and no authentication is needed.
+maintainer:
+  name: iTutorOnline
+  github: LouisVanh
+  website: https://itutoronline.com/book-a-tutor-with-ai
+authentication:
+  type: none
+  instructions: No credentials needed. Point your MCP client at the endpoint.
+endpoints:
+  production: https://itutoronline.com/api/mcp
+capabilities:
+- id: search_tutors
+  name: Search tutors
+  description: Search verified tutors by subject, country, spoken language, max hourly price and minimum rating
+- id: get_tutor
+  name: Get tutor profile
+  description: Full public profile of one tutor including subjects, levels, rate, rating and languages
+- id: get_tutor_reviews
+  name: Get tutor reviews
+  description: Recent written reviews and the average score for a tutor
+- id: list_subjects
+  name: List subjects
+  description: Subjects tutors teach with matching search terms and synonyms
+- id: get_platform_info
+  name: Platform info
+  description: How pricing, free first 30 minutes, packages and booking work
+- id: prepare_booking
+  name: Prepare booking
+  description: Assemble a booking the user confirms and pays in one tap
+- id: request_human_tutor
+  name: Request a tutor
+  description: Hand a tutoring request to the iTutorOnline team, who reply by email
+tags:
+- education
+- tutoring
+- students
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: "2026-12-04T00:00:00Z"
+  security_audit: false
+featured: false
