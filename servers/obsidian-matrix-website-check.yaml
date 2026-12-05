@@ -1,0 +1,50 @@
+id: obsidian-matrix-website-check
+name: Obsidian Matrix Website Check
+category: data-analysis
+description: Free website check for contractors. Runs 9 checks on a public homepage and says in plain language what to fix.
+long_description: |
+  Remote MCP server run by Obsidian Matrix LLC (Pittsburg, California) that checks
+  contractor websites (roofers, HVAC, plumbing, electricians, general contractors).
+  The free_website_check tool runs 9 checks on a public homepage: secure connection,
+  business details for Google (structured data), license number shown, tap-to-call phone,
+  a way to request a quote, address, page title and description, phone-friendly setup and
+  load time, and returns what passes and what needs work as data. list_plans gives prices,
+  commercial_schema_micro_scan returns a Stripe-hosted page for the $89 Fixed Commercial
+  Audit, and pay_with_bitcoin returns the Bitcoin address and amount for a paid plan.
+  It reads only the public page and promises no search ranking. Also available as an
+  A2A agent: https://obsidianmatrixllc.com/.well-known/agent-card.json
+maintainer:
+  name: Obsidian Matrix LLC
+  github: ObsidianMatrixLLC
+  website: https://obsidianmatrixllc.com
+authentication:
+  type: none
+  provider: none
+  instructions: No account or API key needed. Add https://audit.obsidianmatrixllc.com/mcp to your MCP client.
+endpoints:
+  production: https://audit.obsidianmatrixllc.com/mcp
+capabilities:
+- id: free_website_check
+  name: Free website check
+  description: Runs 9 checks on a contractor homepage and returns what passes and what needs work
+- id: list_plans
+  name: Plans and prices
+  description: Lists plans with prices and sign-up pages
+- id: commercial_schema_micro_scan
+  name: Order the Fixed Commercial Audit
+  description: Returns a Stripe-hosted payment page for the $89 written audit
+- id: pay_with_bitcoin
+  name: Pay with Bitcoin
+  description: Returns the Bitcoin address and amount for a paid plan
+tags:
+- data-analysis
+- website-audit
+- seo
+- contractors
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-05T00:00:00Z'
+  security_audit: false
+featured: false
