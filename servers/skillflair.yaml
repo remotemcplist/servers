@@ -1,0 +1,51 @@
+id: skillflair
+name: Skillflair
+category: development
+
+description: Your AI agent, minus today's design slop. For designers and engineers who care how things look.
+
+long_description: |
+  Your AI agent, minus today's design slop. For designers and engineers who care how things look.
+
+  Skillflair keeps watch on the patterns AI tools overuse, as new ones emerge. It names each
+  one, with a rule your agent can use to detect it, and replaces it with fresh directions, so
+  your agent has something better to reach for. It reads a live feed, not a file that went
+  stale last month. It covers interfaces, slide decks, posters, documents, graphics and videos.
+  Read-only, no sign-in, open source.
+
+maintainer:
+  name: Skillflair
+  github: eawar-jpg
+  website: skillflair.easwars.com
+
+authentication:
+  type: none
+  provider: none
+  instructions: |
+    No sign-in is needed.
+    1. Add https://skillflair.easwars.com/api/mcp as a connector or MCP server in your client
+    2. Ask your agent to check Skillflair before it designs
+
+endpoints:
+  production: https://skillflair.easwars.com/api/mcp
+
+capabilities:
+  - id: slop.read
+    name: Get current slop
+    description: Returns the current list of AI design patterns, filterable by format and status
+
+tags:
+  - design
+  - ui
+  - slides
+  - video
+  - ai-slop
+  - mcp
+  - remote
+
+verification:
+  status: pending
+  tested_date: "2026-12-06T00:00:00Z"
+  security_audit: false
+
+featured: false
