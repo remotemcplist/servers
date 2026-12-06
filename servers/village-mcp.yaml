@@ -1,0 +1,70 @@
+id: village-mcp
+name: Village
+category: data-analysis
+
+description: Pregnancy and postnatal classes in London, New York and Paris with published prices, plus UK employer maternity pay. Free, no auth.
+
+long_description: |
+  Village is a free, read-only MCP server over a sourced directory of
+  pregnancy and postnatal classes, courses and clinics in London, New York
+  and Paris: prenatal yoga and pilates, antenatal and hypnobirthing courses,
+  postnatal fitness, mum-and-baby classes and pelvic health physio. Every
+  listing carries the provider's published price (or none), schedule,
+  booking link, source page and the date it was checked. It also returns
+  median class prices per city and category, and enhanced maternity pay at
+  large UK employers quoted from each employer's own policy, computed on
+  any salary. General information, not medical or financial advice.
+  Docs and setup: https://getvillageapp.com/village/connect
+
+maintainer:
+  name: Village
+  github: culda
+  website: getvillageapp.com
+
+authentication:
+  type: none
+  provider: none
+  instructions: |
+    No credentials needed. Add https://getvillageapp.com/village/mcp as a
+    remote (Streamable HTTP) MCP server.
+
+endpoints:
+  production: https://getvillageapp.com/village/mcp
+
+capabilities:
+  - id: find_pregnancy_classes
+    name: Find pregnancy and postnatal classes
+    description: Search by city, category, area, stage, format, price or text; returns published prices, booking and source links
+  - id: list_coverage
+    name: List coverage
+    description: Cities, boroughs and arrondissements, and categories covered, with counts
+  - id: get_pregnancy_class_prices
+    name: Class price index
+    description: Median prices and price transparency per city and category
+  - id: lookup_uk_employer_maternity_pay
+    name: UK employer maternity pay
+    description: Enhanced maternity pay at large UK employers with source quotes, computed on a given salary
+  - id: list_guides
+    name: List guides
+    description: Sourced guides to the best classes by city, class costs and the trimester guide
+  - id: get_guide
+    name: Read a guide
+    description: One guide's summary, key facts, picks and FAQs
+
+tags:
+  - pregnancy
+  - parenting
+  - health
+  - fitness
+  - directory
+  - london
+  - new-york
+  - paris
+  - maternity-pay
+
+verification:
+  status: pending
+  tested_date: "2026-12-06T00:00:00Z"
+  security_audit: false
+
+featured: false
