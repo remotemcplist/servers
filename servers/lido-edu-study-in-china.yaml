@@ -1,0 +1,55 @@
+id: lido-edu-study-in-china
+name: LIDO EDU · Study in China
+category: productivity
+description: Checked study-in-China facts for Indonesian students, with deadlines, fees, programmes and official links.
+long_description: A read-only MCP server from LIDO EDU (PT LIDO EDU CONSULTING, Jakarta) for Indonesian
+  students planning to study in China. It answers from facts checked against each university's or
+  government's own page, and every fact returns its official source and check date. Coverage includes
+  spring 2027 Chinese-language programmes, university facts, upcoming deadlines, scholarships
+  (including the Chinese Government Scholarship), CSCA and HSK, plus a search of china.lidoedu.com.
+  Facts are in English, with Indonesian versions where available. It does not estimate admission chances.
+maintainer:
+  name: LIDO EDU
+  github: WEILGRE
+  website: https://lidoedu.com
+authentication:
+  type: none
+  provider: none
+  instructions: No authentication needed. Add https://china.lidoedu.com/mcp as a remote MCP server (Streamable HTTP).
+endpoints:
+  production: https://china.lidoedu.com/mcp
+capabilities:
+- id: search_programmes
+  name: Search programmes
+  description: Sort spring 2027 Chinese-language programmes by length, age, city and budget
+- id: get_programme
+  name: Get programme
+  description: All checked facts for one programme, each with its official source
+- id: search_answers
+  name: Search answers
+  description: Short answers to common questions about studying in China
+- id: get_university_facts
+  name: Get university facts
+  description: Checked facts for one university, or the list of universities covered
+- id: list_deadlines
+  name: List deadlines
+  description: Upcoming application deadlines in Beijing dates
+- id: get_topic_facts
+  name: Get topic facts
+  description: Scholarships, CSCA, HSK, China and Indonesia rules, and city facts
+- id: search_site
+  name: Search site
+  description: Search pages and articles on china.lidoedu.com
+tags:
+- education
+- study-abroad
+- china
+- indonesia
+- scholarships
+- mcp
+- remote
+verification:
+  status: unverified
+  tested_date: '2026-12-08T00:00:00Z'
+  security_audit: false
+featured: false
