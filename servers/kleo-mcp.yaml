@@ -1,0 +1,58 @@
+id: kleo-mcp
+name: Kleo
+category: ai-ml
+description: Make AI videos and narrated 4K films from your assistant, with the exact credit price shown before each render.
+long_description: Kleo is a hosted video production MCP server. The assistant runs one
+  film workflow through its tools - intake and treatment, an optional photo upload for
+  your own characters, the storyboard, then a render on a GPU rented for the job - and
+  gets back the links to a finished narrated film in 4K at 60 fps (frames by Nano Banana
+  Pro, footage by Seedance 2.5). Every render first states its exact credit cost. Works
+  in Claude, ChatGPT, Grok, Claude Code, Cursor, VS Code and Gemini CLI. Listed in the
+  Official MCP Registry as com.kleooai/kleo.
+maintainer:
+  name: Kleo AI
+  github: tonnooooo
+  website: https://kleooai.com/
+authentication:
+  type: oauth2
+  provider: custom
+  instructions: Add https://mcp.kleooai.com/mcp to your MCP client and finish the OAuth
+    2.1 authorization in the browser (click Start free on Kleo's page). No API key and no
+    password. Docs https://kleooai.com/video-generation-mcp/
+endpoints:
+  production: https://mcp.kleooai.com/mcp
+capabilities:
+- id: kleo_adapt_prompt
+  name: Treatment
+  description: Reads the request, asks for what is missing, returns the spec and the treatment
+- id: kleo_upload_link
+  name: Photo upload
+  description: Link to upload up to 8 photos that Kleo draws the characters from
+- id: kleo_storyboard_guide
+  name: Storyboard guide
+  description: How to write the storyboard - direction block, scenes, shots, limits
+- id: kleo_create_video
+  name: Render
+  description: Checks the storyboard, states the exact credits, starts the film or animatic render
+- id: kleo_get_job
+  name: Job status
+  description: Reports the progress of a render job
+- id: kleo_wait_for_video
+  name: Wait for video
+  description: Waits for the render and reports progress until the film is ready
+- id: kleo_get_result
+  name: Result
+  description: Returns the links to the finished film
+tags:
+- video
+- video-generation
+- ai-video
+- film
+- seedance
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-08T00:00:00Z'
+  security_audit: false
+featured: false
