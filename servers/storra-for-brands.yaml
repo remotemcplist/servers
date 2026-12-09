@@ -1,0 +1,30 @@
+"id": "storra-for-brands"
+"name": "Storra for Brands"
+"category": "communication"
+"description": "Find real charity stories a brand could fund as a cause-marketing campaign. Read-only, no sign-in."
+"long_description": "Find real charity stories a brand could fund as a cause-marketing campaign. Read-only, no sign-in. It is a hosted, read-only MCP server from STORRA LTD, open source (MIT) at https://github.com/storra-eng/storra-mcp. No sign-in or API key is needed."
+"maintainer":
+  "name": "STORRA LTD"
+  "github": "storra-eng"
+  "website": "https://github.com/storra-eng/storra-mcp"
+"authentication":
+  "type": "none"
+"endpoints":
+  "production": "https://mcp.getstorra.com/brands?src=remotemcplist-servers"
+"capabilities":
+  - "id": "campaigns.search"
+    "name": "Find campaign stories"
+    "description": "Search real charity stories a brand could fund and read the full detail."
+"tags":
+  - "charity"
+  - "nonprofit"
+  - "creators"
+  - "brands"
+  - "cause-marketing"
+  - "remote"
+  - "read-only"
+"verification":
+  "status": "pending"
+  "tested_date": "2026-12-09T00:00:00Z"
+  "security_audit": false
+"featured": false
