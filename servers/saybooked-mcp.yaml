@@ -1,0 +1,43 @@
+id: saybooked-mcp
+name: Saybooked MCP Server
+category: productivity
+description: Voice and chat agents book appointments into each client's own Google Calendar or Outlook, and every booking is read back before it is confirmed.
+long_description: Saybooked is a booking layer for AI receptionists and the agencies that build them. Each client connects their own Google Calendar or Outlook through one branded link, with no account on their side. The agent asks for free times and books in the caller's own words ("Friday at 4"), in the calendar owner's time zone and in English, Spanish, German, French, Italian or Portuguese. Every booking is written to the calendar and read back before the agent is told it is confirmed, with a confirmation code to read to the caller. After a call, check_call reports what the call really did, and list_missed_bookings lists callers who wanted an appointment and got none.
+maintainer:
+  name: Saybooked
+  github: pixelric-spec
+  website: https://saybooked.com
+authentication:
+  type: api-key
+  provider: saybooked
+  instructions: 'Send "Authorization: Bearer <api key>". A free trial key needs no sign-up (POST https://saybooked.com/v1/trial); a full key comes from https://saybooked.com/login. Docs: https://saybooked.com/docs/mcp'
+endpoints:
+  production: https://saybooked.com/mcp
+capabilities:
+- id: availability
+  name: Check availability
+  description: Free times in a connected calendar, from the caller's own words, in the owner's time zone
+- id: booking
+  name: Book, move and cancel
+  description: Create, reschedule and cancel bookings; each booking is read back from the calendar and returns a confirmation code
+- id: connect
+  name: Connect client calendars
+  description: Create a branded connect link so a client can connect Google Calendar or Outlook without an account
+- id: call-checks
+  name: Call checks and missed bookings
+  description: Report what a call really booked and list callers who wanted an appointment and got none
+tags:
+- productivity
+- calendar
+- booking
+- scheduling
+- google-calendar
+- outlook
+- voice-agents
+- mcp
+- remote
+verification:
+  status: unverified
+  tested_date: '2026-12-09T00:00:00Z'
+  security_audit: false
+featured: false
