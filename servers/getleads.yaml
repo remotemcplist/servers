@@ -1,0 +1,41 @@
+id: getleads
+name: GetLeads
+category: data-analysis
+description: Search, enrich, and export B2B contacts and companies from AI agents through a hosted MCP server.
+long_description: |
+  GetLeads gives AI agents direct access to B2B contact and company data through MCP. Agents can search 509M+ contacts and 17.8M+ companies, count matches before exporting, find decision makers, enrich people, inspect hiring signals, and return CSV or JSON results.
+maintainer:
+  name: GetLeads
+  github: hrishimittal
+  website: https://www.getleads.io
+authentication:
+  type: oauth2
+  provider: getleads
+  instructions: |
+    Connect the production endpoint from an OAuth-capable MCP client and sign in to GetLeads. Headless clients can use a GetLeads API key as a bearer token.
+endpoints:
+  production: https://app.getleads.io/api/mcp
+capabilities:
+  - id: contacts.search
+    name: Search Contacts
+    description: Search B2B contacts by title, seniority, industry, company size, location, and contact-data availability.
+  - id: contacts.export
+    name: Export Contacts
+    description: Export matched contacts to CSV with available work emails, personal emails, and phone numbers.
+  - id: companies.search
+    name: Search Companies
+    description: Search companies by industry, headcount, revenue, funding, technology, and location.
+  - id: people.enrich
+    name: Enrich People
+    description: Batch-enrich people from LinkedIn URLs, work emails, or phone numbers.
+tags:
+  - b2b-data
+  - lead-generation
+  - sales
+  - enrichment
+  - remote
+verification:
+  status: pending
+  tested_date: "2026-12-10T00:00:00Z"
+  security_audit: false
+featured: false
