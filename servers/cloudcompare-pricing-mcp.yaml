@@ -1,0 +1,39 @@
+id: cloudcompare-pricing-mcp
+name: CloudCompare.dev Cloud Pricing MCP Server
+category: cloud
+description: Free, read-only cloud infrastructure pricing: plans, list prices and monthly cost estimates.
+long_description: CloudCompare.dev is a cloud infrastructure pricing comparison site (VPS, databases, hosting, storage and more), not 3D point cloud software. This free, read-only MCP server lets an AI assistant list providers, read plans and list prices, estimate the monthly cost of a workload and compare two providers. No API key is needed, and the answers contain no affiliate links. Documentation is at https://cloudcompare.dev/mcp.
+maintainer:
+  name: CloudCompare.dev
+  github: AtMeszaros
+  website: cloudcompare.dev
+authentication:
+  type: none
+  provider: cloudcompare
+  instructions: No account or API key is needed. Rate limit is about 30 requests per minute per IP address.
+endpoints:
+  production: https://cloudcompare.dev/api/mcp
+capabilities:
+- id: list_providers
+  name: List providers
+  description: List the cloud providers CloudCompare tracks, with their categories and page links.
+- id: get_provider_plans
+  name: Get provider plans
+  description: Get one provider's plans, USD monthly list prices and included limits.
+- id: estimate_monthly_cost
+  name: Estimate monthly cost
+  description: Estimate a workload's monthly cost in one category and rank providers by price.
+- id: compare_providers
+  name: Compare providers
+  description: Compare two providers on a workload's monthly cost.
+tags:
+- cloud
+- pricing
+- cost-estimation
+- mcp
+- remote
+verification:
+  status: unverified
+  tested_date: '2026-12-11T00:00:00Z'
+  security_audit: false
+featured: false
