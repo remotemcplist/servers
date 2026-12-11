@@ -1,0 +1,67 @@
+id: cleaningredients-mcp
+name: CleanIngredients MCP
+category: data-analysis
+description: Read-only botanical ingredient sourcing research, supplier documentation coverage, bulk price references, and buyer cost calculators.
+
+long_description: |
+  CleanIngredients provides a free, public Streamable HTTP MCP server for
+  US supplement buyers researching China-origin botanical ingredient suppliers.
+  Nine read-only tools cover ingredient research, company-published supplier
+  leads, evidence coverage, bulk price references, buyer cost calculations,
+  and RFQ brief drafting. Documentation scores indicate public evidence,
+  not independent testing, product safety, or quality approval.
+  No inquiry, email, or order is submitted by the MCP tools.
+
+maintainer:
+  name: CleanIngredients
+  github: burmanharry
+  website: https://cleaningredients.co
+
+authentication:
+  type: none
+  provider: cleaningredients
+  instructions: |
+    Add https://cleaningredients.co/api/mcp as a Streamable HTTP remote
+    server in a compatible MCP client. No API key or account is required.
+    Documentation: https://cleaningredients.co/developers/mcp
+
+endpoints:
+  production: https://cleaningredients.co/api/mcp
+
+capabilities:
+  - id: search_ingredients
+    name: Search Ingredients
+    description: Read botanical names, grades, research stages and buying considerations.
+  - id: search_supplier_research
+    name: Search Supplier Research
+    description: Find company-published botanical supplier leads with source URLs and outstanding checks.
+  - id: get_evidence_coverage
+    name: Evidence Coverage
+    description: Read documented evidence coverage across supported botanical markets.
+  - id: get_bulk_prices
+    name: Bulk Price References
+    description: Read published asking-price medians and ranges.
+  - id: calculate_landed_cost
+    name: Calculate Landed Cost
+    description: Estimate buyer-provided per-kilogram and total costs.
+  - id: calculate_active_cost
+    name: Calculate Active Cost
+    description: Compare cost per active gram.
+  - id: build_sourcing_brief
+    name: Draft RFQ Brief
+    description: Draft sourcing inquiry text for buyer review without submitting it.
+
+tags:
+  - botanicals
+  - procurement
+  - supplement-ingredients
+  - sourcing
+  - evidence
+  - mcp
+  - remote
+
+verification:
+  status: pending
+  security_audit: false
+
+featured: false
