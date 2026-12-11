@@ -1,0 +1,52 @@
+id: agentscout-mcp
+name: AgentScout
+category: ai-ml
+
+description: "Free, read-only search over 6,300+ AI agent tools and 3,200+ MCP servers. No sign-up."
+
+long_description: |
+  The AgentScout MCP server lets an AI assistant search a free directory of more than 6,300 AI agent tools and 3,200 MCP servers. It is public, read-only and needs no sign-up or API key. Assistants can search tools, open a tool's details, list categories and get suggestions for a task. It is published in the Official MCP Registry as com.agentscouthq/directory, and setup steps for Claude, Cursor and VS Code are on the connect page.
+
+maintainer:
+  name: AgentScout
+  github: Clampdown-web
+  website: agentscouthq.com
+
+authentication:
+  type: none
+  provider: none
+  instructions: |
+    No credentials are required. In your MCP client, add a Streamable HTTP server pointed at https://mcp.agentscouthq.com/mcp.
+
+endpoints:
+  production: https://mcp.agentscouthq.com/mcp
+
+capabilities:
+  - id: search_tools
+    name: Search Tools
+    description: Search the directory of AI agent tools and MCP servers by keyword, with optional filters
+  - id: best_for_task
+    name: Best for Task
+    description: Suggest tools for a task described in plain words
+  - id: get_tool
+    name: Get Tool
+    description: Full listing for one tool by slug, including description, pricing, and links
+  - id: list_categories
+    name: List Categories
+    description: Every category with its tool count and page URL
+  - id: list_packages
+    name: List Packages
+    description: AgentScout maker listing and launch packages
+
+tags:
+  - ai-ml
+  - directory
+  - mcp
+  - remote
+
+verification:
+  status: pending
+  tested_date: "2026-12-10T00:00:00Z"
+  security_audit: false
+
+featured: false
