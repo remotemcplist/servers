@@ -1,0 +1,46 @@
+id: kyc-central
+name: KYC Central
+category: security
+description: Due diligence on UK companies from Companies House, four sanctions lists and the UK sector registers
+long_description: Due diligence on UK companies from Companies House, four sanctions lists and the UK sector
+  registers. Search companies, read their register profile, run a risk assessment with over 50 built-in
+  rules, check the FCA, Charity Commission, Gambling Commission, HMRC AML supervision, CQC and SRA registers,
+  and screen company names against the UK, UN, US (OFAC) and EU sanctions lists. Read-only; matches are
+  candidates for the user to confirm.
+maintainer:
+  name: KYC Central
+  github: KYC-Central-Ltd
+  website: https://kyccentral.co.uk
+authentication:
+  type: oauth2
+  provider: kyc-central
+  instructions: Add the server URL to your MCP client and sign in with a KYC Central account on the
+    Professional plan when asked. Setup guides are at https://kyccentral.co.uk/ai-assistants
+endpoints:
+  production: https://api.kyccentral.co.uk/mcp
+capabilities:
+  - id: search
+    name: Company search
+    description: Search UK companies by name or number and read their Companies House profile
+  - id: assess
+    name: Risk assessment
+    description: Run over 50 built-in risk rules on a UK company and read the result
+  - id: registers
+    name: Sector registers
+    description: Check the UK sector registers for possible matches to a company
+  - id: sanctions
+    name: Sanctions screening
+    description: Screen company names against the UK, UN, US (OFAC) and EU sanctions lists
+tags:
+  - kyc
+  - aml
+  - due-diligence
+  - companies-house
+  - sanctions
+  - uk
+  - remote
+verification:
+  status: unverified
+  tested_date: '2026-12-11T00:00:00Z'
+  security_audit: false
+featured: false
