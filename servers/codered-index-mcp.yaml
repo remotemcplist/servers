@@ -1,0 +1,63 @@
+id: codered-index-mcp
+name: Codered Index
+category: data-analysis
+
+description: Score any public site for AI-crawler and AI-answer readiness, rank domains in a category, and compare 2 to 10 sites check by check.
+
+long_description: |
+  The Codered AI Readiness Index holds 300 public sites, 167 of them scored, checked daily.
+  Each site gets a score out of 100, a grade, a rank, a category and 11 named checks.
+
+  index_score returns one domain: score, grade, rank, category, last check time and all 11 checks
+  with the points won and the points each check can give.
+  index_rank lists the highest ranked domains in a category.
+  index_compare puts 2 to 10 domains side by side in a matrix whose scores array is aligned to the
+  domains array, so the same index in every row belongs to the same domain.
+  index_changes lists every score and grade change recorded since a date, newest first.
+
+  Every tool returns compact JSON from the Codered data API. The transport is stateless
+  Streamable HTTP at a single endpoint. A free key takes 100 calls a day and 20 bulk pulls a day and
+  is made with a POST that needs no email and no account; without a key index_score still answers
+  with the free sample, marked sample: true.
+
+maintainer:
+  name: CodeRed Engine
+  github: codered-dot
+  website: codered-engine.workers.dev
+
+authentication:
+  type: api-key
+  instructions: |
+    The key is optional. To get one, send an empty POST to
+    https://data.codered-engine.workers.dev/v1/keys and copy the key from the answer: it is shown
+    once and only its hash is stored. No email, no password, no signup form.
+    Send the key as the X-Codered-Key header on the MCP request; the server passes it to the data
+    API and never stores or logs it. Without the header index_score answers with the free sample.
+
+endpoints:
+  production: https://codered-index-mcp.codered-engine.workers.dev/mcp
+
+capabilities:
+  - id: index.index_score
+    name: Score one domain
+    description: Score one public domain out of 100 and return its grade, rank, category and all 11 checks with the points each check can give.
+  - id: index.index_rank
+    name: Rank domains in the index
+    description: List one page of the highest ranked domains, optionally filtered by category, with score, grade, rank and check time.
+  - id: index.index_compare
+    name: Compare domains check by check
+    description: Compare 2 to 10 domains in one row-aligned matrix of all 11 checks, and list the domains the index does not cover.
+  - id: index.index_changes
+    name: Score changes since a date
+    description: List every score and grade change recorded since a date, newest first, with the old score, the new score and the difference.
+
+tags:
+  - ai
+  - seo
+  - llms-txt
+  - ai-crawlers
+  - website-audit
+  - json
+
+verification: unverified
+featured: false
