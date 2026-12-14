@@ -1,0 +1,32 @@
+id: bellyfed
+name: BellyFed
+category: productivity
+description: Create and manage BellyFed trips, photos, posters, books, spending, prep lists, and food notes.
+long_description: |
+  Check an itinerary for travel time, create a private trip from a prompt,
+  edit stops, organize packing lists and track expenses. Review sensitive changes
+  in BellyFed before they take effect.
+maintainer:
+  name: BellyFed
+  github: BellyFed
+  website: www.bellyfed.com
+authentication:
+  type: oauth2
+  provider: bellyfed
+  instructions: |
+    Add the production URL to your MCP client, sign in to BellyFed in the browser
+    and approve the permissions you need. See https://www.bellyfed.com/help/connected-apps
+endpoints:
+  production: https://mcp.bellyfed.com/mcp
+capabilities:
+  - id: trips
+    name: Plan trips
+    description: Check itineraries, create private trips and edit stops.
+  - id: spending
+    name: Track spending
+    description: Review trip expenses and record approved changes.
+tags: [travel, trips, itinerary, remote]
+verification:
+  status: pending
+  security_audit: false
+featured: false
