@@ -1,0 +1,42 @@
+id: loan-dominator-mcp
+name: Loan Dominator
+category: payments
+
+description: "Loan Dominator prices business-purpose DSCR loans across a panel of DSCR lenders and returns the best terms a deal qualifies for, for real estate investors and the AI agents working for them."
+long_description: |
+  Loan Dominator prices business-purpose DSCR loans across a panel of DSCR lenders and returns the best terms a deal qualifies for, for real estate investors and the AI agents working for them. A quote takes no personal information. The MCP server needs no key. Each quote compares current pricing from every lender on the panel whose guidelines fit the deal.
+
+maintainer:
+  name: NLPI LLC
+  website: https://www.loandominator.com
+
+authentication:
+  type: none
+  provider: none
+  instructions: |
+    The MCP server needs no key.
+
+endpoints:
+  production: https://www.loandominator.com/mcp
+
+capabilities:
+  - id: quote_requirements
+    name: "Quote requirements"
+    description: "What a quote needs before you ask for one: every field, which are required, the accepted values, and what comes back. Nothing is priced."
+  - id: get_quote
+    name: "Get a DSCR quote"
+    description: "Prices a business-purpose DSCR (debt service coverage ratio) loan on a non-owner-occupied 1 to 4 unit investment property across the panel and returns the best terms the deal qualifies for, as indicative terms. Takes the deal only: no name, email, phone or other personal information; a request with a contact block is refused. quote_requirements lists every field this tool takes. Every answer includes a disclosure field stating that the figures are indicative and not an offer of credit."
+
+tags:
+  - finance
+  - real-estate
+  - dscr
+  - mcp
+  - remote
+
+verification:
+  status: pending
+  tested_date: "2026-12-14T00:00:00Z"
+  security_audit: false
+
+featured: false
