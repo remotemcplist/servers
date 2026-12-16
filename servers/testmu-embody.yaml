@@ -1,0 +1,53 @@
+id: testmu-embody
+name: TestMu Embody
+category: cloud
+description: Lease real iPhones and Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops for AI agents to drive, billed per minute
+long_description: |
+  TestMu Embody, from TestMu AI (formerly LambdaTest), is a hosted MCP server that gives an AI agent
+  its own machine: a macOS VM with Xcode, an iOS Simulator, a Linux (Ubuntu) desktop, an Android
+  emulator, a real Android phone or a real iPhone. The agent sees the screen, taps, types and clicks,
+  runs shell commands on macOS, Linux and the Android emulator, installs builds and reads device logs,
+  then releases the machine, which is wiped. Billed per minute in credits; the Free plan includes
+  500 credits.
+maintainer:
+  name: TestMu AI
+  github: LambdaTest
+  website: https://www.testmuai.com/marketplace/embody/
+authentication:
+  type: oauth2
+  provider: custom
+  instructions: |
+    1. Add the server to your MCP client, for example:
+       claude mcp add --transport http embody https://embody-mcp.lambdatest.com/mcp
+    2. On first use the client opens a browser to sign in with your TestMu AI account (OAuth).
+    3. For CI, send Authorization: Basic base64(username:access_key) from secrets.
+endpoints:
+  production: https://embody-mcp.lambdatest.com/mcp
+capabilities:
+- id: lease.manage
+  name: Lease Machines
+  description: Create, check, extend and release leases on real phones, emulators, simulators, Macs and Linux desktops (lease_create, lease_get, lease_extend, lease_release)
+- id: screen.control
+  name: See and Control the Screen
+  description: Take screenshots with a UI tree and tap, type, click or swipe (look, act, wait_for)
+- id: shell.exec
+  name: Run Commands
+  description: Run shell commands and move files on macOS, Linux and the Android emulator (exec, file_transfer)
+- id: apps.logs
+  name: Apps and Device Logs
+  description: Install builds, read device logs and record the screen (app_upload, app_control, device_logs, record)
+tags:
+- agent-sandbox
+- computer-use
+- real-devices
+- ios
+- android
+- macos
+- linux
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-16T00:00:00Z'
+  security_audit: false
+featured: false
