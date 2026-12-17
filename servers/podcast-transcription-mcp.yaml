@@ -1,0 +1,43 @@
+id: podcast-transcription-mcp
+name: Podcast Transcription MCP
+category: ai-ml
+description: Transcribe podcast RSS feeds, Apple Podcasts links and MP3/MP4 files to text, SRT/VTT subtitles and JSON
+long_description: |
+  Remote MCP endpoint for the Podcast Transcription Actor on Apify. An AI agent can pass audio or
+  video file URLs, podcast RSS feeds or Apple Podcasts show links and get back full transcripts,
+  timestamped segments, RAG-ready chunks and SRT/VTT subtitle files. About 100 languages with
+  automatic detection (Whisper large-v3 turbo). Scheduled runs only transcribe new episodes.
+  Pay per audio minute ($0.005); failed files are not charged. No speaker labels.
+maintainer:
+  name: seo4you2be
+  github: seo4you2be-design
+  website: https://apify.com/seo4you2be/podcast-audio-transcriber
+authentication:
+  type: oauth2
+  provider: apify
+  instructions: |
+    Add the URL as a remote MCP server and sign in with your Apify account (OAuth),
+    or send your Apify API token as an "Authorization: Bearer <token>" header.
+endpoints:
+  production: https://mcp.apify.com/?tools=seo4you2be/podcast-audio-transcriber
+capabilities:
+- id: transcribe
+  name: Transcribe audio
+  description: Transcribe audio or video file URLs to text with timestamps
+- id: rss
+  name: Podcast feeds
+  description: Transcribe the newest or only new episodes of podcast RSS feeds and Apple Podcasts shows
+- id: subtitles
+  name: Subtitles
+  description: Create SRT and WebVTT subtitle files
+tags:
+- transcription
+- speech-to-text
+- podcast
+- subtitles
+- apify
+verification:
+  status: unverified
+  tested_date: '2026-12-17T00:00:00Z'
+  security_audit: false
+featured: false
