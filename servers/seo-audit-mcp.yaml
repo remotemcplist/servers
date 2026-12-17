@@ -1,0 +1,43 @@
+id: seo-audit-mcp
+name: Bulk SEO Audit & Core Web Vitals MCP
+category: data-analysis
+description: Bulk SEO audit of URLs or sitemaps - broken links, redirects, noindex, meta tags, AI-crawler blocks, Core Web Vitals
+long_description: |
+  Remote MCP endpoint for the Bulk SEO Audit & Broken Link Checker Actor on Apify. An AI agent can
+  audit a list of URLs or a whole sitemap and get one row per page: status code, redirect chains,
+  indexability, canonical, title/meta/H1, JSON-LD schema, broken links and whether GPTBot, ClaudeBot
+  or PerplexityBot are blocked by robots.txt. With the user's own free Google API key it adds
+  real-user Core Web Vitals (LCP, INP, CLS) and Lighthouse scores. $1.50 per 1,000 pages.
+maintainer:
+  name: seo4you2be
+  github: seo4you2be-design
+  website: https://apify.com/seo4you2be/cwv-seo-monitor
+authentication:
+  type: oauth2
+  provider: apify
+  instructions: |
+    Add the URL as a remote MCP server and sign in with your Apify account (OAuth),
+    or send your Apify API token as an "Authorization: Bearer <token>" header.
+endpoints:
+  production: https://mcp.apify.com/?tools=seo4you2be/cwv-seo-monitor
+capabilities:
+- id: seo-audit
+  name: Technical SEO audit
+  description: Status, redirects, indexability, canonical, meta tags and schema per page
+- id: broken-links
+  name: Broken link check
+  description: Find 404/5xx links and redirect chains on every page
+- id: core-web-vitals
+  name: Core Web Vitals
+  description: Real-user LCP, INP and CLS plus Lighthouse scores (user's own Google API key)
+tags:
+- seo
+- broken-links
+- core-web-vitals
+- sitemap
+- apify
+verification:
+  status: unverified
+  tested_date: '2026-12-17T00:00:00Z'
+  security_audit: false
+featured: false
