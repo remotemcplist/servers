@@ -1,0 +1,44 @@
+id: sprites-ads-mcp
+name: Sprites Ads MCP
+category: productivity
+description: AI ads agent that makes and runs Google, Meta, LinkedIn, TikTok, Reddit and Microsoft ads from Claude, ChatGPT or Cursor
+long_description: Sprites is the AI ads agent. The Sprites Ads MCP lets Claude, ChatGPT,
+  Cursor, Codex, Gemini and Grok make your ads (video included) and run them on Google,
+  Meta, Microsoft, LinkedIn, TikTok and Reddit, plus SEO and AEO work. Every change waits
+  for your approval. Sign in with OAuth using a Sprites account; no API key needed.
+  Trusted by over 10,000 users and 1000+ marketing teams, with $80M+ in ad spend managed.
+maintainer:
+  name: Sprites
+  github: sprites-ai
+  website: https://www.sprites.ai/mcp
+authentication:
+  type: oauth2
+  provider: sprites
+  instructions: Add https://mcp.sprites.ai/mcp as a custom connector and sign in with
+    your Sprites account (OAuth). Plans from $29/mo with a 7-day trial for $1.
+endpoints:
+  production: https://mcp.sprites.ai/mcp
+capabilities:
+- id: create-ads
+  name: Create Ads
+  description: Make ad copy, images and video ads for every channel
+- id: launch-campaigns
+  name: Launch and Optimize Campaigns
+  description: Launch and optimize Google, Meta, LinkedIn, TikTok, Reddit and Microsoft ads with approval gates
+- id: research
+  name: Research and Reporting
+  description: Competitor research, performance reports and SEO/AEO content
+tags:
+- marketing
+- advertising
+- google-ads
+- meta-ads
+- linkedin-ads
+- ai-agent
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-17T00:00:00Z'
+  security_audit: false
+featured: false
