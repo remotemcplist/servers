@@ -1,0 +1,62 @@
+id: optanik
+name: Optanik
+category: monitoring
+description: RMM and IT management for MSPs and IT teams. Devices, patches, BitLocker keys, help desk tickets and passwords on Windows, Linux and macOS.
+long_description: |
+  Optanik is an RMM and IT management platform for MSPs, IT teams and homelabs. Its hosted MCP server
+  lets an AI assistant (Claude, ChatGPT, Cursor, VS Code) work with an Optanik workspace in plain English.
+  With a Read-only connection it can list devices and see which are offline, check patch status and missing
+  updates, review security posture and BitLocker, read event logs and inventory, search help desk tickets,
+  and look up Keyring vault entries (secrets stay masked unless the key may reveal them; every reveal is
+  audit-logged). With Full access it can also create and update tickets, scan and install patches, run
+  automations, manage LAN shares and networking, and manage Keyring entries. Each connection is approved
+  for one workspace and one access level and can be revoked in Optanik under Settings, MCP Access.
+  Free for homelabs and personal use up to 30 computers. Setup guide: https://github.com/Optanik/optanik-mcp
+maintainer:
+  name: Optanik LLC
+  github: Optanik
+  website: optanik.com
+authentication:
+  type: oauth2
+  provider: custom
+  instructions: |
+    1. Create a free Optanik account at https://optanik.com and enroll at least one computer.
+    2. In Optanik, open Settings > MCP Access and turn MCP access on.
+    3. In your MCP client add https://app.optanik.com/mcp. The client registers itself (OAuth dynamic client registration).
+    4. Sign in to Optanik and approve one workspace as Read-only or Full access.
+    Clients that only accept a fixed header can use a key from Settings > MCP Access as "Authorization: Bearer opt_mcp_...".
+endpoints:
+  production: https://app.optanik.com/mcp
+capabilities:
+- id: devices.read
+  name: Devices and inventory
+  description: List devices, find offline machines, read details, metrics, event logs and installed software
+- id: patches.manage
+  name: Patch management
+  description: Check patch status and missing updates on Windows, Linux and macOS; scan and install with Full access
+- id: security.read
+  name: Security and BitLocker
+  description: Read security posture, policies and the BitLocker recovery key archive
+- id: tickets.manage
+  name: Help desk tickets
+  description: Search, read, create, reply to and update help desk tickets, with time tracking for MSPs
+- id: keyring.manage
+  name: Password vault
+  description: Look up Keyring vault entries (masked by default) and manage entries with Full access
+- id: automations.manage
+  name: Automations and networking
+  description: Run automations and manage the overlay network and LAN shares
+tags:
+- rmm
+- msp
+- it-management
+- patch-management
+- remote-management
+- help-desk
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: "2026-12-18T00:00:00Z"
+  security_audit: false
+featured: false
