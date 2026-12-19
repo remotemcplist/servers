@@ -1,0 +1,57 @@
+id: predictiontool-mcp
+name: PredictionTool
+category: data-analysis
+
+description: Live Polymarket and Kalshi prediction market odds with PredictionTool's dated AI probability estimates. Free, read-only, no auth.
+
+long_description: |
+  PredictionTool's remote MCP server lets an AI assistant look up live
+  prediction markets from Polymarket and Kalshi. It can search markets by
+  topic, return one market's Yes price, volume, closing date and
+  PredictionTool's dated AI estimate with its reasons, and list the busiest
+  markets by category with the gap between the AI estimate and the price.
+  It is read-only: it never places trades or holds money, AI estimates can be
+  wrong, and nothing it returns is financial advice. Listed in the Official
+  MCP Registry as ai.predictiontool/predictiontool. Limit: 30 tool calls a
+  minute per IP.
+
+maintainer:
+  name: PredictionTool
+  github: nikgemini9-lab
+  website: predictiontool.ai
+
+authentication:
+  type: none
+  provider: none
+  instructions: |
+    No account or key needed. Add https://predictiontool.ai/mcp as a remote
+    (Streamable HTTP) MCP server in your client. Setup for Claude, Cursor,
+    VS Code and Claude Code: https://predictiontool.ai/mcp-server
+
+endpoints:
+  production: https://predictiontool.ai/mcp
+
+capabilities:
+  - id: search_markets
+    name: Search markets
+    description: Search live Polymarket and Kalshi markets by topic
+  - id: get_market
+    name: Get market
+    description: One market's price, volume, closing date and dated AI estimate with reasons
+  - id: top_markets
+    name: Top markets
+    description: Busiest markets by category, with the gap between the AI estimate and the price
+
+tags:
+  - prediction-markets
+  - polymarket
+  - kalshi
+  - finance
+  - odds
+
+verification:
+  status: pending
+  tested_date: "2026-12-19T00:00:00Z"
+  security_audit: false
+
+featured: false
