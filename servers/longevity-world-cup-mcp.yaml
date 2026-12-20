@@ -1,0 +1,52 @@
+id: longevity-world-cup-mcp
+name: Longevity World Cup
+category: data-analysis
+
+description: Explore public Longevity World Cup standings, compare athletes and flag teams, and track rank changes.
+
+long_description: |
+  Look up a season's results, see who moved up the leaderboard and compare
+  athletes side by side. Preview where a hypothetical score would rank
+  without submitting an entry. The hosted server offers 23 read-only tools.
+
+maintainer:
+  name: Longevity World Cup
+  github: nopara73
+  website: longevityworldcup.com
+
+authentication:
+  type: none
+  instructions: |
+    Connect to the production endpoint over Streamable HTTP.
+    No account or API key is required.
+    Setup guide: https://longevityworldcup.com/plugin/support#mcp
+
+endpoints:
+  production: https://longevityworldcup.com/mcp
+
+capabilities:
+  - id: get_standings
+    name: Standings
+    description: Filter live standings by division, generation, flag or region.
+  - id: compare_athletes
+    name: Athlete comparison
+    description: Compare the public results of selected athletes.
+  - id: get_rank_changes
+    name: Rank changes
+    description: Find athletes who have moved up or down the leaderboard.
+  - id: preview_rank
+    name: Rank preview
+    description: Estimate where a hypothetical score would place in the field.
+
+tags:
+  - longevity
+  - competition
+  - biomarkers
+  - leaderboards
+
+verification:
+  status: pending
+  tested_date: "2026-12-20T11:03:10Z"
+  security_audit: false
+
+featured: false
