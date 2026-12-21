@@ -1,0 +1,43 @@
+id: simowl-mcp
+name: SimOwl travel eSIM
+category: productivity
+description: Find prepaid travel eSIM plans for 200+ countries, check phone eSIM support and estimate trip data.
+long_description: |
+  SimOwl's official remote MCP server lets AI assistants find prepaid, data-only travel eSIM plans
+  for 200+ countries and 10 regions, with prices in the traveller's currency and links to buy on
+  simowl.com. It can also check whether a phone model supports eSIM and estimate how much data a
+  trip needs. Read-only tools, no authentication. Also listed in the official MCP Registry as
+  com.simowl/esim.
+maintainer:
+  name: SimOwl
+  website: https://simowl.com
+authentication:
+  type: none
+  provider: none
+  instructions: No credentials needed. Add https://simowl.com/mcp as a remote MCP server (Streamable HTTP).
+endpoints:
+  production: https://simowl.com/mcp
+capabilities:
+- id: plans.search
+  name: Find eSIM plans
+  description: Travel eSIM plans for a destination with data, days, price and buy link
+- id: destinations.list
+  name: List destinations
+  description: Countries and regions with plans and from prices
+- id: phone.check
+  name: Check phone eSIM support
+  description: Whether a phone model supports eSIM
+- id: data.estimate
+  name: Estimate trip data
+  description: How much mobile data a trip needs
+tags:
+- travel
+- esim
+- mobile-data
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-21T00:00:00Z'
+  security_audit: false
+featured: false
