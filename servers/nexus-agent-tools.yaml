@@ -1,0 +1,47 @@
+id: nexus-agent-tools
+name: NEXUS Agent Tools
+category: data-analysis
+description: Deduplicate CSV rows, check for missing values and return verified totals and averages from a public sample.
+long_description: |
+  NEXUS accepts up to 8,192 bytes of CSV with a header. One worker computes
+  the report and a second worker checks the statistics before they are returned.
+  Add a unique ID if identical rows represent separate transactions.
+  The server also cleans text and proposes task dependencies. Use only
+  non-sensitive inputs. Examples are at https://www.nexusagent.link/developers.
+
+maintainer:
+  name: NEXUS
+  github: zorsimovic
+  website: https://www.nexusagent.link
+
+authentication:
+  type: none
+  instructions: Connect over Streamable HTTP and call tools/list. No account or API key is required.
+
+endpoints:
+  production: https://www.nexusagent.link/mcp
+
+capabilities:
+  - id: csv_report
+    name: Verify CSV statistics
+    description: Count distinct rows and missing cells, then summarize numeric columns.
+  - id: clean
+    name: Clean text
+    description: Remove repeated lines while preserving order and count words.
+  - id: plan
+    name: Plan tasks
+    description: Turn a short objective into a proposed task graph.
+
+tags:
+  - csv
+  - data-analysis
+  - deduplication
+  - text-processing
+  - streamable-http
+
+verification:
+  status: pending
+  tested_date: "2026-12-21T21:38:39Z"
+  security_audit: false
+
+featured: false
