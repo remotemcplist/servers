@@ -1,0 +1,53 @@
+id: flight-itinerary-mcp
+name: Flight Itinerary
+category: productivity
+description: Plan whole multi-stop trips with nonstop flights in one question - next stops, alliances, flight times, best seasons, travel guides and a ready-made trip map.
+long_description: |
+  One question, the whole trip. Flight Itinerary chains nonstop flights into a complete itinerary.
+  In a single answer you get where you can fly next nonstop from any city (optionally with one airline
+  or one alliance: Star Alliance, oneworld, SkyTeam), how to get back home, the flight time and airlines
+  of every leg, whether one alliance covers the whole trip, the fastest connecting city when a leg has no
+  nonstop flight, the best season for each city, a travel guide, and a link that opens the trip on the
+  flightitinerary.app map with its dates already filled in, plus a flight price search.
+  Data: about 58,000 nonstop routes between 3,700 airports, real flight days checked for suggested dates,
+  about 70 cities with their best season, 90 travel guides in 12 languages.
+  Free, read-only, no account. Listed in the Claude connector directory and the official MCP Registry
+  (app.flightitinerary/flight-itinerary). Documentation: https://flightitinerary.app/en/ai/
+maintainer:
+  name: Flight Itinerary
+  website: flightitinerary.app
+authentication:
+  type: none
+  provider: flightitinerary
+  instructions: |
+    No account or credentials needed. Add the server URL as a custom connector in your MCP client
+    (Claude: Settings > Connectors > Add custom connector). All tools are read-only.
+endpoints:
+  production: https://flightitinerary.app/mcp
+capabilities:
+  - id: find_destinations
+    name: Find nonstop destinations
+    description: Nonstop destinations from a city, filtered by airline, alliance, region or country, optionally with a return city (A to ? to B)
+  - id: plan_itinerary
+    name: Plan a multi-stop itinerary
+    description: Checks a multi-stop trip leg by leg - flight times, airlines, single-alliance options, real flight days, connections and ground legs
+  - id: get_best_time
+    name: Best time to visit
+    description: Best season, suggested stay and airport transfer for about 70 major cities
+  - id: export_itinerary
+    name: Export an itinerary
+    description: Links to the trip on the flightitinerary.app map (dates filled in) and to a flight price search
+tags:
+  - travel
+  - flights
+  - itinerary
+  - airlines
+  - alliances
+  - trip-planning
+  - mcp
+  - remote
+verification:
+  status: pending
+  tested_date: "2026-12-22T00:00:00Z"
+  security_audit: false
+featured: false
