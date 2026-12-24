@@ -1,0 +1,51 @@
+id: whichprogram-mcp
+name: whichprogram
+category: data-analysis
+description: Find affiliate programs by country or network and compare commissions, payout conditions and cookie windows.
+
+long_description: |
+  Search for affiliate programs by market, category or network, then compare
+  the terms of two to four programs. If a merchant appears on more than one
+  network, select the offer to check which terms apply.
+  Results are available in English and German. The hosted server is read-only.
+  It cannot submit applications, access publisher accounts or track earnings.
+
+maintainer:
+  name: whichprogram
+  github: blogmojo
+  website: www.whichprogram.com
+
+authentication:
+  type: none
+  instructions: |
+    Add https://www.whichprogram.com/mcp as a Streamable HTTP server.
+    No account or API key is required.
+    Setup guide: https://www.whichprogram.com/mcp/help
+
+endpoints:
+  production: https://www.whichprogram.com/mcp
+
+capabilities:
+  - id: search_affiliate_programs
+    name: Search affiliate programs
+    description: Filter programs by country, network, category or commission type.
+  - id: get_affiliate_program
+    name: Get program details
+    description: Look up a program or one of its network offers.
+  - id: compare_affiliate_programs
+    name: Compare affiliate programs
+    description: Compare the recorded terms of two to four distinct programs side by side.
+
+tags:
+  - affiliate-marketing
+  - commissions
+  - research
+  - marketing
+  - remote
+
+verification:
+  status: pending
+  tested_date: "2026-12-24T18:21:21Z"
+  security_audit: false
+
+featured: false
