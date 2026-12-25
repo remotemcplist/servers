@@ -1,0 +1,47 @@
+id: martllm
+name: MartLLM
+category: ai-ml
+description: One API for 1,400+ chat, image, video and voice models that quotes a price per call before running it
+long_description: |
+  Hosted model marketplace reached over the Model Context Protocol, with
+  endpoints that are also OpenAI- and Anthropic-compatible. An agent can list
+  models and get the price of a specific call before spending anything, then
+  run it. Generation is billed per call and needs a Bearer API key; the keyless
+  /mcp/public endpoint exposes only the three read-only tools get_model,
+  list_models and quote. There is no free tier, only a one-off signup credit.
+maintainer:
+  name: MartLLM, Inc.
+  github: al-global-tech
+  website: martllm.com
+authentication:
+  type: api-key
+  provider: custom
+  instructions: |
+    1. Create an account at https://martllm.com
+    2. Create an API key in the dashboard
+    3. Send it as `Authorization: Bearer <key>` to https://api.martllm.com/mcp
+    Read-only tools (get_model, list_models, quote) also answer without a key at
+    https://api.martllm.com/mcp/public.
+endpoints:
+  production: https://api.martllm.com/mcp
+capabilities:
+- id: quote
+  name: Quote a call
+  description: Return the price of one call before running it, keyless
+- id: list_models
+  name: List models
+  description: List chat, image, video, speech and music models with their prices
+- id: generate
+  name: Generate media
+  description: Run a chat completion or generate an image, video, speech clip or music track
+tags:
+- ai-ml
+- martllm
+- mcp
+- remote
+- llm
+verification:
+  status: pending
+  tested_date: '2026-12-25T00:00:00Z'
+  security_audit: false
+featured: false
