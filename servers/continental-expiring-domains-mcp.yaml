@@ -1,0 +1,49 @@
+id: continental-expiring-domains-mcp
+name: continental.net Expiring Domains
+category: data-analysis
+description: Expiring, deleted and auctioned domains with Ahrefs DR, Moz DA, referring domains and Wayback history. Free, read-only, no key.
+long_description: |
+  The continental.net MCP server lets AI assistants search the daily lists of
+  domains that expire today and tomorrow, deleted names that are free to register
+  now, and live expired-domain auctions. Every result carries free SEO metrics:
+  Ahrefs Domain Rating, Moz DA, Majestic Trust and Citation Flow, referring
+  domains, age, and a Clean Score built from the domain's Wayback Machine history.
+  Read-only, no account or key, 300 tool calls per hour per IP. Also listed in the
+  official MCP Registry as net.continental/expiring-domains.
+maintainer:
+  name: continental.net
+  github: Continentalnet
+  website: https://www.continental.net
+authentication:
+  type: none
+  provider: none
+  instructions: |
+    No credentials needed. Add https://www.continental.net/mcp as a remote MCP
+    server (Streamable HTTP) in your MCP client.
+endpoints:
+  production: https://www.continental.net/mcp
+capabilities:
+  - id: search_expiring_domains
+    name: Search expiring domains
+    description: Search expiring and deleted domains with backlink filters (DR, referring domains, TLD, length, digits, hyphens)
+  - id: get_domain
+    name: Domain details
+    description: Metrics, drop date, Clean Score with reasons and Wayback history for one domain
+  - id: search_domain_auctions
+    name: Search domain auctions
+    description: Live expired-domain auctions, closeouts and backorder auctions with Ahrefs DR 20+
+  - id: drop_stats
+    name: Drop statistics
+    description: Totals for the list, DR 20+ names, names free to register now and drops per date
+tags:
+  - domains
+  - expired-domains
+  - seo
+  - backlinks
+  - mcp
+  - remote
+verification:
+  status: pending
+  tested_date: "2026-12-25T00:00:00Z"
+  security_audit: false
+featured: false
