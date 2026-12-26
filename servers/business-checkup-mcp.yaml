@@ -1,0 +1,80 @@
+id: business-checkup-mcp
+name: Business Checkup by Dostal Technology
+category: data-analysis
+description: "Outside-in business case study: rivals, their prices, whether AI names it, what to fix first."
+long_description: |
+  Business Checkup by Dostal Technology is an outside-in business case study of one business:
+  who its rivals are and what they charge, whether ChatGPT and other AI assistants name it,
+  how its website and local listings hold up, and what to fix first. Every finding carries its
+  evidence tag; verified facts and judgments are never blended. Free tools quote prices and
+  request a quick site check (up to 3 findings emailed after the address confirms). Paid
+  reports are Starter $49 and Full $150, with sections from $12: a person pays on Stripe
+  Checkout, then the agent confirms the business, adds context, starts the report and fetches
+  the PDF links. Docs: https://github.com/mdostal/business-checkup-mcp and
+  https://audit.mdostal.com/llms.txt. Contact: audit@mdostal.com.
+
+maintainer:
+  name: Dostal Technology LLC
+  github: mdostal
+  website: audit.mdostal.com
+
+authentication:
+  type: none
+  provider: custom
+  instructions: |
+    1. No account, sign-in or API key is needed.
+    2. Add https://audit.mdostal.com/mcp to your MCP client as a Streamable HTTP server.
+    3. After create_order, keep the returned sale_id and status_token; later tools take them as arguments.
+
+endpoints:
+  production: https://audit.mdostal.com/mcp
+
+capabilities:
+  - id: list_offers
+    name: List offers
+    description: Reports and sections with prices, any sale in force, and the terms version an order accepts
+  - id: quote
+    name: Quote a selection
+    description: The exact price of a selection, line by line, with an optional promotion code
+  - id: request_site_check
+    name: Request a site check
+    description: Free quick check of a website; up to 3 findings emailed after the address confirms
+  - id: create_order
+    name: Create an order
+    description: Creates an order and returns the Stripe Checkout link a person opens to pay
+  - id: get_status
+    name: Get order status
+    description: Where an order is, the business found, the usual delivery date and next actions
+  - id: confirm_business
+    name: Confirm the business
+    description: After payment, confirm the business the order is about
+  - id: get_context
+    name: Get the intake context
+    description: Intake answers prefilled from the business site and the questions to answer first
+  - id: submit_context
+    name: Add context for the report
+    description: What the business sells, where, its goals, known competitors, links and notes
+  - id: start_report
+    name: Start the report
+    description: Starts the paid report once the business is confirmed
+  - id: get_report_links
+    name: Get report links
+    description: Once delivered, links to the report and brief PDFs, valid 15 minutes
+
+tags:
+  - business
+  - competitive-analysis
+  - competitors
+  - pricing
+  - ai-visibility
+  - local
+  - reports
+  - mcp
+  - remote
+
+verification:
+  status: pending
+  tested_date: "2026-12-26T00:00:00Z"
+  security_audit: false
+
+featured: false
