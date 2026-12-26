@@ -1,5 +1,5 @@
 id: nova-civai-nova
-name: Nova (CIVAI)
+name: Nova by CIVAI
 category: productivity
 description: One connector for every Nova feature, including agents, chats, leads, outreach, ads, products and payments.
 long_description: 'One connector for every Nova feature: agents, chats, leads, outreach, ads, products and payments. It also covers Nova Inbox, content and loops. tools/list returns find_tools, run_tool and the most used tools, and every other Nova tool runs by name through run_tool. Connect at https://nova.civai.co/mcp/agents/nova (Streamable HTTP) with OAuth 2.1 or a Nova API key. Use is billed in paid Nova credits under the signed-in plan. The server is hosted and proprietary; the listing repo https://github.com/civai-technologies/nova-mcp-by-nova-civai (MIT) holds packaging metadata only. Official MCP Registry name: co.civai.nova/nova.'
