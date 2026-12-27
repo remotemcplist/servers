@@ -1,0 +1,40 @@
+id: green-earth-estonia
+name: Green Earth Estonia
+category: data-analysis
+description: Environmental and register context of every Estonian address, building
+  and parcel from open registers
+long_description: Official remote MCP server of Green Earth, which publishes the environmental
+  and register context of every Estonian address, building and parcel from open registers
+  (flood maps, noise maps, climate series, protected nature, monuments, building register).
+  Read-only; answers in JSON-LD with each source's attribution. Also listed in the
+  official MCP Registry (ee.avaandmed.haljas).
+maintainer:
+  name: Green Earth
+  github: peepkungas
+  website: https://haljas.avaandmed.ee
+authentication:
+  type: oauth2
+  provider: id.gw.ee
+  instructions: OAuth 2.1 with dynamic client registration; sign in at https://id.gw.ee
+endpoints:
+  production: https://haljas.avaandmed.ee/mcp
+capabilities:
+- id: find
+  name: Find
+  description: Find a place, street, address, building or parcel by name or register code
+- id: get_thing
+  name: Get thing
+  description: Environmental and register context of an address, building, parcel or place
+- id: get_events
+  name: Get events
+  description: Events and warnings for a thing, such as weather warnings
+- id: list_datasets
+  name: List datasets
+  description: Source datasets with their publishers and licences
+- id: describe_model
+  name: Describe model
+  description: The data model and JSON-LD context
+tags: [environment, open-data, estonia, geospatial, real-estate, mcp, remote]
+verification:
+  status: unverified
+featured: false
