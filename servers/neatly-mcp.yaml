@@ -1,0 +1,50 @@
+id: neatly-mcp
+name: neatly MCP Server
+category: data-analysis
+description: Check rental car, vacation rental, hotel and deposit damage bills against the company's own rules and the law, US and Australia
+long_description: |
+  neatly gives agents the published damage rules of rental car and car hire
+  companies, vacation and holiday rental platforms, hotels and landlords, and
+  checks an actual bill against them. Agents can run the free check on the
+  user's bill and photos, look up deadlines and fees (loss of use, admin,
+  diminished value) by country or US state, list the evidence to ask for, and
+  find where to complain. Every rule links to its source with the date it was
+  read. The full report is bought by the user on Stripe's own page; agents never
+  handle card details. General information, not legal advice.
+  Docs: https://checkneatly.com/llms.txt
+maintainer:
+  name: neatly
+  github: AwakeWeb3
+  website: https://checkneatly.com
+authentication:
+  type: none
+  provider: custom
+  instructions: No credentials needed. Add https://checkneatly.com/mcp (US) or https://getneatly.com.au/mcp (Australia) as a remote MCP server or custom connector.
+endpoints:
+  production: https://checkneatly.com/mcp
+capabilities:
+- id: bill.check
+  name: Check a Bill
+  description: Free check of a damage bill and the photos sent, with the amount at stake and the points to dispute
+- id: rules.lookup
+  name: Damage Rules
+  description: A company's published damage rules, deadlines and fee rules, sourced and dated
+- id: evidence.request
+  name: Evidence to Request
+  description: What to ask the company for, with a free reply asking for it
+- id: complaints.route
+  name: Where to Complain
+  description: Card disputes, regulators and company contacts in the US and Australia
+tags:
+- consumer-rights
+- rental-car
+- vacation-rental
+- security-deposit
+- travel
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-28T00:00:00Z'
+  security_audit: false
+featured: false
