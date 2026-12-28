@@ -1,0 +1,50 @@
+id: declouder
+name: DeClouder
+category: ai-ml
+description: "Remote MCP server with 23 pay-per-call tools for agents (image, PDF, speech, text, QR). Pay with x402 USDC on Base or prepaid credits."
+long_description: |
+  DeClouder's remote MCP server lets agents discover and call 23 pay-per-call
+  operations without an account or API key. Seven free tools list services,
+  show prices and limits, return a binding quote and fetch job results. Each paid
+  operation is also a tool following the x402 MCP transport: the first call
+  returns a payment request, the caller signs with its own wallet and retries,
+  and the charge settles only after a successful result, with a signed receipt.
+  Several services are outcome priced: an unusable result is not charged.
+  Prepaid credits (Stripe) are an alternative to wallet payment. The server
+  never holds buyer keys or funds. Proprietary hosted service; source is not public.
+
+maintainer:
+  name: DeClouder Solutions, Inc.
+  github: DeClouderAI
+  website: declouder.ai
+
+authentication:
+  type: none
+  instructions: |
+    Discovery tools need no authentication. Paid tool calls are paid per call
+    with x402 (USDC on Base) from the caller's own wallet, or from prepaid credits.
+
+endpoints:
+  production: https://api.declouder.ai/mcp
+
+capabilities:
+  - id: discover
+    name: Discovery
+    description: List services, prices, limits and get a binding quote (free tools).
+  - id: paid-operations
+    name: Paid operations
+    description: 23 pay-per-call tools for images, documents, audio, text and QR codes.
+
+tags:
+  - mcp
+  - remote
+  - x402
+  - payments
+  - ai-ml
+
+verification:
+  status: unverified
+  tested_date: '2026-12-27T00:00:00Z'
+  security_audit: false
+
+featured: false
