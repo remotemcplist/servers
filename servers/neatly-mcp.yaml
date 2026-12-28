@@ -1,0 +1,62 @@
+id: neatly-mcp
+name: neatly MCP Server
+category: data-analysis
+description: Check rental car, hotel, deposit and vacation rental damage bills free against the company's own rules, then have neatly handle the dispute, US and Australia
+long_description: |
+  neatly checks a damage bill against the company's own published rules and the
+  law, then handles the dispute for the user. Agents run the free check on the
+  user's bill and photos, look up deadlines and fees (loss of use, admin,
+  diminished value) by country or US state, list the evidence to ask for, and
+  find where to complain. For bills answered by email (rental car and car hire
+  claims teams, landlords, hotels), have_neatly_handle_it returns neatly's page
+  where the user authorizes neatly and saves a card. neatly then emails the
+  company in the user's name, reads every answer and follows up until it settles
+  in writing, asking the user before accepting any offer. The fee is 30% of what
+  neatly saves the user (up to US$300 or A$450), charged only once the company
+  confirms the lower amount in writing, and nothing if nothing is saved. Agents
+  never give the user's permission and never handle card details. Every rule
+  links to its source with the date it was read. General information, not legal
+  advice.
+  Docs: https://checkneatly.com/llms.txt
+maintainer:
+  name: neatly
+  github: AwakeWeb3
+  website: https://checkneatly.com
+authentication:
+  type: none
+  provider: custom
+  instructions: No credentials needed. Add https://checkneatly.com/mcp (US) or https://getneatly.com.au/mcp (Australia) as a remote MCP server or custom connector.
+endpoints:
+  production: https://checkneatly.com/mcp
+capabilities:
+- id: bill.check
+  name: Check a Bill
+  description: Free check of a damage bill and the photos sent, with the amount at stake and the points to dispute
+- id: rules.lookup
+  name: Damage Rules
+  description: A company's published damage rules, deadlines and fee rules, sourced and dated
+- id: evidence.request
+  name: Evidence to Request
+  description: What to ask the company for, with a free reply asking for it
+- id: dispute.handle
+  name: Handle the Dispute
+  description: neatly writes to the company in the user's name until it settles in writing; a fee only from a confirmed saving
+- id: case.status
+  name: Case Status and Decisions
+  description: Where the case stands, and the user's own decision on an offer passed back to neatly
+- id: complaints.route
+  name: Where to Complain
+  description: Card disputes, regulators and company contacts in the US and Australia
+tags:
+- consumer-rights
+- rental-car
+- vacation-rental
+- security-deposit
+- travel
+- mcp
+- remote
+verification:
+  status: pending
+  tested_date: '2026-12-29T00:00:00Z'
+  security_audit: false
+featured: false
