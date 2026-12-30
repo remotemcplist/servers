@@ -1,0 +1,45 @@
+id: apimaster-mcp
+name: APIMaster MCP
+category: ai-ml
+description: List available models, generate images and videos, and check video tasks by ID.
+long_description: |
+  Connect a remote MCP client to APIMaster with OAuth. Choose an available model
+  and submit a generation request using account credits. Save the video task ID
+  to check the render later without submitting a duplicate job.
+maintainer:
+  name: APIMaster
+  github: apimaster-ai
+  website: apimaster.ai
+authentication:
+  type: oauth2
+  provider: apimaster
+  instructions: |
+    1. Open https://apimaster.ai/mcp/setup and select your client.
+    2. Add https://apimaster.ai/mcp as a remote HTTP server.
+    3. Sign in through the browser and review the requested permissions.
+    4. List available models before submitting a paid generation request.
+endpoints:
+  production: https://apimaster.ai/mcp
+capabilities:
+  - id: models.list
+    name: List models
+    description: Show models available to the connected account.
+  - id: images.generate
+    name: Generate an image
+    description: Submit a billable image generation request.
+  - id: videos.create
+    name: Create a video
+    description: Start a billable render and return a task ID.
+  - id: videos.get
+    name: Check a video task
+    description: Retrieve the status of an existing render by ID.
+tags:
+  - image-generation
+  - video-generation
+  - oauth
+  - remote
+verification:
+  status: pending
+  tested_date: "2026-12-30T03:24:48Z"
+  security_audit: false
+featured: false
