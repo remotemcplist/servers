@@ -1,0 +1,32 @@
+id: thejobsapi-mcp
+name: The Jobs API free sample
+category: data-analysis
+description: Search 500 US job postings by title, city, state or remote status and follow the employer links.
+long_description: |
+  The sample refreshes daily at midnight UTC. Ask for three nursing jobs in a state
+  or compare job titles across cities. Results come from the same daily sample,
+  so a missing match does not mean there are no openings in that city.
+  This endpoint exposes search only and needs no account.
+maintainer:
+  name: The Jobs API
+  github: thejobsapi
+  website: thejobsapi.com
+authentication:
+  type: none
+  instructions: Connect directly using Streamable HTTP. No API key is needed.
+endpoints:
+  production: https://thejobsapi.com/mcp/demo
+capabilities:
+  - id: search_jobs
+    name: Search sample jobs
+    description: Filter the daily sample and return matching job postings with links.
+tags:
+  - jobs
+  - search
+  - employment
+  - remote
+verification:
+  status: pending
+  tested_date: "2026-12-30T23:02:49Z"
+  security_audit: false
+featured: false
