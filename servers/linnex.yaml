@@ -1,0 +1,42 @@
+id: linnex
+name: Linnex
+category: productivity
+description: Search workspace knowledge, recall project decisions and read wiki pages from an MCP client.
+long_description: |
+  Connect an AI assistant to a Linnex workspace over Streamable HTTP.
+  Search for relevant documents, retrieve prior project decisions and
+  check the source wiki page before drafting a response. Tool discovery
+  is public. Workspace data requires OAuth and appropriate permissions.
+maintainer:
+  name: Linnex
+  github: zamb124
+  website: linnex.io
+authentication:
+  type: oauth2
+  provider: linnex
+  instructions: |
+    Add https://linnex.io/mcp as a remote Streamable HTTP server.
+    Sign in to Linnex in the browser and authorize the requested access.
+    See https://linnex.io/documentation/en/mcp/ for client setup.
+endpoints:
+  production: https://linnex.io/mcp
+capabilities:
+  - id: rag_search
+    name: Knowledge search
+    description: Search the authorized knowledge base for relevant passages.
+  - id: networkle_memory_recall
+    name: Project memory
+    description: Retrieve previously saved project context.
+  - id: wiki_search
+    name: Wiki search
+    description: Find wiki pages relevant to a question.
+tags:
+  - productivity
+  - knowledge-base
+  - memory
+  - wiki
+verification:
+  status: pending
+  tested_date: "2026-12-31T21:05:28Z"
+  security_audit: false
+featured: false
