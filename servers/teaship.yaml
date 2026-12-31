@@ -1,0 +1,63 @@
+id: teaship
+name: Teaship
+category: development
+
+description: Release notes API and MCP server. Create, search, publish and read changelogs from Claude, Cursor or any MCP client.
+
+long_description: |
+  Teaship stores your release notes and publishes them to a feed per project.
+  The remote MCP server (Streamable HTTP) lets AI assistants list projects,
+  create projects, search past release notes, draft new entries, publish them
+  and read the public feed. The same data is available over a REST API with an
+  OpenAPI 3.1 spec, and a GitHub Actions example publishes notes on every release.
+  Free plan with 500 requests a month; the MCP server is available on paid plans.
+
+maintainer:
+  name: TeaAD6
+  github: TeaAD6
+  website: changelog-api.adelateasestak.workers.dev
+
+authentication:
+  type: api-key
+  provider: custom
+  instructions: |
+    1. Open https://changelog-api.adelateasestak.workers.dev and sign up with your email to get an API key (clk_...)
+    2. Upgrade to the Starter or Pro plan to enable the MCP server
+    3. In your MCP client, add the server URL and the header "Authorization: Bearer clk_..."
+    4. Docs: https://changelog-api.adelateasestak.workers.dev/docs
+
+endpoints:
+  production: https://changelog-api.adelateasestak.workers.dev/mcp
+
+capabilities:
+  - id: list_projects
+    name: List projects
+    description: List your release-notes projects
+  - id: create_project
+    name: Create project
+    description: Create a new release-notes project
+  - id: search_changelogs
+    name: Search changelogs
+    description: Full-text search across your release notes
+  - id: create_changelog
+    name: Create changelog
+    description: Create a draft release-notes entry
+  - id: publish_changelog
+    name: Publish changelog
+    description: Publish a draft entry to the project feed
+  - id: get_feed
+    name: Get feed
+    description: Read the published feed of a project
+
+tags:
+  - changelog
+  - release-notes
+  - developer-tools
+  - github-actions
+
+verification:
+  status: pending
+  tested_date: "2026-12-31T00:00:00Z"
+  security_audit: false
+
+featured: false
