@@ -1,0 +1,43 @@
+id: manuvar
+name: Manuvar
+category: development
+description: Lets ChatGPT or Claude read, edit, build and test the code in project folders the user chooses on their own Windows PC. Every change can be undone.
+long_description: Manuvar is a Windows app by Mosaico Media. After it is installed, ChatGPT or Claude can work on the code in project folders the user chooses on their own PC - read and search files, make edits that can be undone, build the project, run its tests and read the build errors. Every change is shown to the user first and can be undone. Free during the beta; Windows only. The endpoint below is the entry point ChatGPT and Claude connect to; the project files stay on the user's PC.
+maintainer:
+  name: Mosaico Media
+  github: MosaicoMedia
+  website: manuvar.com
+authentication:
+  type: oauth2
+  provider: custom
+  instructions: Install Manuvar on Windows from https://manuvar.com. In ChatGPT or Claude, add https://app.manuvar.com/mcp as a connector and start the sign-in. Enter the activation code shown by the Manuvar app on your PC, then allow access.
+endpoints:
+  production: https://app.manuvar.com/mcp
+capabilities:
+- id: project-files
+  name: Project files
+  description: List the allowed project folders, list, read, view and search files, compare files and find references
+- id: changes
+  name: Reversible changes
+  description: Edit files, stage and apply changes, and undo them
+- id: build-test
+  name: Build and test
+  description: Build the project, run its tests, read build errors and audit code
+- id: version-control
+  name: Version control
+  description: Read git status, diffs and history
+- id: databases
+  name: SQL Server databases
+  description: List databases and objects and run read queries
+tags:
+- development
+- mcp
+- windows
+- code
+- files
+- git
+verification:
+  status: pending
+  tested_date: '2027-01-01T00:00:00Z'
+  security_audit: false
+featured: false
