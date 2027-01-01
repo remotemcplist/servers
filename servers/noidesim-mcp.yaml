@@ -1,0 +1,55 @@
+id: noidesim-mcp
+name: NoIDeSim eSIM MCP Server
+category: payments
+description: Search prepaid travel eSIM data plans for 180+ countries and order them with crypto or Telegram Stars, no account or ID
+long_description: |
+  Remote MCP server for NoIDeSim, a travel eSIM service that works without KYC.
+  AI assistants can look up destinations, compare data plans (data amount, validity,
+  network type, price in USD) and create an order paid with crypto or Telegram Stars.
+  No account, email or ID is needed: the order code is used to check status and
+  receive the eSIM activation details (SM-DP+ address, activation code, QR page).
+  Docs: https://www.noidesim.com/api-docs-for-ai
+
+maintainer:
+  name: NoIDeSim
+  github: oliverstiford
+  website: noidesim.com
+
+authentication:
+  type: none
+  provider: none
+  instructions: |
+    No authentication required. Add the endpoint URL to any MCP client
+    that supports Streamable HTTP.
+
+endpoints:
+  production: https://www.noidesim.com/mcp
+
+capabilities:
+  - id: search_destinations
+    name: Search destinations
+    description: Find countries and regions with eSIM plans and the lowest price
+  - id: get_plans
+    name: Get plans
+    description: List data plans for a destination with data, validity, network and price
+  - id: create_order
+    name: Create order
+    description: Create an order and get crypto or Telegram Stars payment instructions
+  - id: get_order
+    name: Get order
+    description: Check order status and get eSIM activation details when delivered
+
+tags:
+  - esim
+  - travel
+  - mobile-data
+  - crypto
+  - mcp
+  - remote
+
+verification:
+  status: pending
+  tested_date: "2027-01-02T00:00:00Z"
+  security_audit: false
+
+featured: false
